@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>NexusSpire Bridge</title>
+    <style>
+      body {
+        width: 280px;
+        margin: 0;
+        padding: 12px;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+      h1 {
+        font-size: 14px;
+        margin: 0 0 8px;
+      }
+      .status {
+        font-size: 12px;
+        padding: 6px 8px;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        background: #1e293b;
+      }
+      .status.ok {
+        color: #4ade80;
+      }
+      .status.err {
+        color: #f87171;
+      }
+      label {
+        display: block;
+        font-size: 11px;
+        margin-bottom: 4px;
+        color: #94a3b8;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 6px 8px;
+        margin-bottom: 8px;
+        border-radius: 6px;
+        border: 1px solid #334155;
+        background: #020617;
+        color: #f8fafc;
+        font-size: 12px;
+      }
+      button {
+        width: 100%;
+        padding: 7px 10px;
+        border: none;
+        border-radius: 6px;
+        background: #38bdf8;
+        color: #020617;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>NexusSpire Bridge</h1>
+    <div id="status" class="status">Checking...</div>
+    <label for="port">Local WebSocket Port</label>
+    <input id="port" type="number" placeholder="47891" />
+    <label for="token">Auth Token (~/.nexusspire/token)</label>
+    <input id="token" type="password" placeholder="Paste token here" />
+    <button id="save">Save &amp; Connect</button>
+    <script src="popup.js"></script>
+  </body>
+</html>

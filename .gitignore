@@ -1,0 +1,25 @@
+# Rust build artifacts
+/bridge-server/target/
+**/*.rs.bk
+*.pdb
+
+# Personal browser data & local backups (never commit!)
+/backups/
+*.token
+token
+
+# Node / temporary scripts
+node_modules/
+*.mjs
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
+.env.*

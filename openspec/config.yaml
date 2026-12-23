@@ -1,0 +1,13 @@
+schema: spec-driven
+
+context: |
+  Project: NexusSpire
+  Purpose: Local Rust MCP + WebSocket bridge connecting Antigravity Desktop to Chromium browsers (Microsoft Edge, Google Chrome, Brave) via a Manifest V3 extension.
+  Components:
+  - bridge-server/ (Rust binary `nexusspire-server`): MCP over stdio (JSON-RPC 2.0) + localhost WebSocket bridge on 127.0.0.1:47891 + safe local file organizer.
+  - extension/ (Chromium MV3 extension): Service worker WebSocket client with keepalive alarms + popup UI for port/token configuration.
+  Constraints:
+  - Bind WebSocket strictly to 127.0.0.1 with mandatory token handshake (~/.nexusspire/token or NEXUSSPIRE_TOKEN).
+  - Never write diagnostics to stdout (stdout is reserved for MCP JSON-RPC frames).
+  - Respect Chromium MV3 security boundaries (no internal chrome://settings or edge://settings rewriting).
+  - On this machine, build Rust using `stable-x86_64-pc-windows-gnullvm` (LLVM-MinGW) unless MSVC Build Tools are installed.

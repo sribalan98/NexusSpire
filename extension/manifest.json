@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "NexusSpire Bridge",
+  "version": "0.2.0",
+  "description": "Full Chromium bridge for NexusSpire: tabs, custom tab groups, bookmarks, downloads, history, extensions, privacy flags, and site permissions.",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "bookmarks",
+    "downloads",
+    "history",
+    "management",
+    "privacy",
+    "contentSettings",
+    "storage",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "NexusSpire Bridge"
+  }
+}
